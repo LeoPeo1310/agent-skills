@@ -1,6 +1,6 @@
 # agent-skills
 
-Battle-tested, sanitized `SKILL.md` files for AI agents, taken from real homelab and engineering workflows. No proprietary fluff: each skill describes one workflow that actually runs in production here, with the rules, checks and failure cases that made it reliable.
+Battle-tested, sanitized `SKILL.md` files and templates for AI agents, taken from real homelab, engineering and everyday agent workflows. No proprietary fluff: each skill describes one workflow that actually runs in production here, with the rules, checks and failure cases that made it reliable.
 
 Every skill is generic. Paths, device names and private categories are replaced by `<PLACEHOLDER>` values, so you fill in your own setup once and then use the skill as is.
 
@@ -19,6 +19,7 @@ Always let the agent load the skill fresh before each run instead of relying on 
 | Skill | Version | Description |
 | --- | --- | --- |
 | [`skills/verified-archive-filing/SKILL.md`](skills/verified-archive-filing/SKILL.md) | `1.0.0` | File finished work into a 3-tier archive (24/7 primary, optional cloud copy, optional local backup) without overwriting, with SHA-256 verification and safe workspace cleanup. |
+| [`skills/car-dossier-template/SKILL.md`](skills/car-dossier-template/SKILL.md) | `1.0.0` | Build and maintain a versioned, source-backed Markdown vehicle dossier from phone photos, with private owner chapters separated from buyer-facing chapters for a clean resale export (includes blank `TEMPLATE.md` and synthetic `EXAMPLE_DOSSIER.md`). |
 
 ## Versioning & Contributing
 
